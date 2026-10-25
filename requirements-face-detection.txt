@@ -1,0 +1,7 @@
+# Optional dependencies for utils/face_detection.py
+# Install using: pip install -r requirements-face-detection.txt
+-r requirements.txt
+
+retina-face==0.0.17
+tensorflow==2.19.0
+tf_keras==2.19.0

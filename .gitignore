@@ -1,0 +1,60 @@
+# Python bytecode and tooling
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+config.yaml
+config.local.yaml
+
+# Private or large research data
+data/
+raw_data/
+processed_data/
+private/
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.ncs
+*.edf
+*.mat
+*.xlsx
+*.sqlite
+*.db
+
+# Generated analysis results and figures
+results/
+outputs/
+cache/
+table1_outputs/
+*.tif
+*.tiff
+*.log
+
+# Archives and local backups
+*.zip
+*.tar
+*.tar.gz
+*.bak
+*~
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
