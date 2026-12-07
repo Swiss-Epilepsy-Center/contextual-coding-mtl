@@ -24,4 +24,10 @@ The patient-level electrophysiological data are not publicly available due to et
 
 ## Citation
 
-Please cite the associated manuscript when using this code. Publication details and a permanent code archive DOI will be added when available.
+This repository contains the analysis code accompanying the manuscript **“Single neurons in human medial temporal lobe encode contextual features during dynamic visual experience.”**
+
+The code is archived on Zenodo (version v1.0.0):
+
+**DOI:** [https://doi.org/10.5281/zenodo.24934558](https://doi.org/10.5281/zenodo.24934558)
+
+Please cite the associated manuscript and the archived code version when using this repository.
